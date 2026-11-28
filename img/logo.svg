@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <rect width="64" height="64" rx="14" fill="#17324D"/>
-  <rect x="14" y="16" width="36" height="34" rx="4" fill="none" stroke="#fff" stroke-width="4"/>
-  <line x1="14" y1="26" x2="50" y2="26" stroke="#fff" stroke-width="4"/>
-  <line x1="23" y1="11" x2="23" y2="20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-  <line x1="41" y1="11" x2="41" y2="20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-  <path d="M32 31 V43 M26 38 L32 44 L38 38" fill="none" stroke="#FF7A59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="13" width="40" height="38" rx="5" fill="#fff"/>
+  <path d="M12 18a5 5 0 0 1 5-5h30a5 5 0 0 1 5 5v7H12z" fill="#FF7A59"/>
+  <g stroke="#17324D" stroke-width="2.5">
+    <line x1="12" y1="25" x2="52" y2="25"/>
+    <line x1="12" y1="34" x2="52" y2="34"/>
+    <line x1="12" y1="42.5" x2="52" y2="42.5"/>
+    <line x1="25.5" y1="13" x2="25.5" y2="51"/>
+    <line x1="38.5" y1="13" x2="38.5" y2="51"/>
+  </g>
+  <rect x="12" y="13" width="40" height="38" rx="5" fill="none" stroke="#fff" stroke-width="0"/>
 </svg>
