@@ -30,7 +30,7 @@ FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 # (filename, heading, supporting line). Copy is the page name only — no ratings or counts.
 PAGES = [
     ("home.png", "Free trip and budget calculators", "Trip budget, group split, ski cost, and vacation savings."),
-    ("calculators.png", "Free Travel Budget Calculators", "Trip budget, group split, ski cost, and vacation savings."),
+    ("calculators.png", "Free Travel Budget Calculators, No Sign-Up", "Plan a trip budget, split group costs, price a ski trip, and save each month."),
     ("trip-budget-calculator.png", "Trip Budget Calculator", "Lodging, transport, food, activities, and a buffer."),
     ("group-trip-cost-splitter.png", "Group Trip Cost Splitter", "Who paid, who shares, and who owes whom."),
     ("ski-trip-cost-calculator.png", "Ski Trip Cost Calculator", "Passes, rentals, and lodging. Ski days stay separate from nights."),
@@ -38,7 +38,7 @@ PAGES = [
     ("privacy.png", "Privacy Policy", "Calculator inputs stay in the browser."),
     ("about.png", "About DownloadPlanner", "Free calculators and spreadsheet planners."),
     ("404.png", "Page not found", "DownloadPlanner"),
-    ("blog.png", "Guides", "How to budget for a trip, and how to save before you book."),
+    ("blog.png", "Trip planning guides", "Budget a trip, save toward it, and share the cost."),
     ("how-to-budget-for-a-trip.png", "How to Budget for a Trip", "Costs, a buffer, and a per-person figure."),
     ("how-to-save-money-on-a-trip.png", "10 Ways to Save Money on a Trip", "Set a total, cap the big lines, and save toward a date."),
     ("splitwise-alternative.png", "Free Splitwise Alternative", "A one-off group trip, in the browser, with no account."),
