@@ -30,6 +30,7 @@ FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 # (filename, heading, supporting line). Copy is the page name only — no ratings or counts.
 PAGES = [
     ("home.png", "Free trip and budget calculators", "Trip budget, group split, ski cost, and vacation savings."),
+    ("calculators.png", "Free Travel Budget Calculators", "Trip budget, group split, ski cost, and vacation savings."),
     ("trip-budget-calculator.png", "Trip Budget Calculator", "Lodging, transport, food, activities, and a buffer."),
     ("group-trip-cost-splitter.png", "Group Trip Cost Splitter", "Who paid, who shares, and who owes whom."),
     ("ski-trip-cost-calculator.png", "Ski Trip Cost Calculator", "Passes, rentals, and lodging. Ski days stay separate from nights."),
