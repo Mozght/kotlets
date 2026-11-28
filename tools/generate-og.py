@@ -37,6 +37,10 @@ PAGES = [
     ("privacy.png", "Privacy Policy", "Calculator inputs stay in the browser."),
     ("about.png", "About DownloadPlanner", "Free calculators and spreadsheet planners."),
     ("404.png", "Page not found", "DownloadPlanner"),
+    ("blog.png", "Guides", "How to budget for a trip, and how to save before you book."),
+    ("how-to-budget-for-a-trip.png", "How to Budget for a Trip", "Costs, a buffer, and a per-person figure."),
+    ("how-to-save-money-on-a-trip.png", "10 Ways to Save Money on a Trip", "Set a total, cap the big lines, and save toward a date."),
+    ("splitwise-alternative.png", "Free Splitwise Alternative", "A one-off group trip, in the browser, with no account."),
 ]
 
 
