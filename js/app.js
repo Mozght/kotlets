@@ -20,6 +20,32 @@
     });
   }
 
+  /* Calculator submenu: keyboard, hover, and the mobile menu */
+  var subItem = document.querySelector(".has-sub");
+  var subBtn = document.querySelector(".sub-toggle");
+  if (subItem && subBtn) {
+    subBtn.addEventListener("click", function () {
+      var open = subItem.classList.toggle("is-open");
+      subBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    subItem.addEventListener("focusin", function () {
+      subBtn.setAttribute("aria-expanded", "true");
+    });
+    subItem.addEventListener("focusout", function (e) {
+      if (!subItem.contains(e.relatedTarget)) {
+        subItem.classList.remove("is-open");
+        subBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && (subItem.classList.contains("is-open") || subItem.contains(document.activeElement))) {
+        subItem.classList.remove("is-open");
+        subBtn.setAttribute("aria-expanded", "false");
+        subBtn.focus();
+      }
+    });
+  }
+
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
