@@ -57,9 +57,25 @@
     gtag("event", "calculator_used", { calculator: slug });
   }
 
-  function trackEtsyClick(url) {
+  function linkLabel(anchor) {
+    if (!anchor) return "";
+    var labelled = anchor.getAttribute("aria-label");
+    if (labelled) return labelled;
+    var clone = anchor.cloneNode(true);
+    var hidden = clone.querySelectorAll(".visually-hidden");
+    for (var i = 0; i < hidden.length; i++) {
+      hidden[i].parentNode.removeChild(hidden[i]);
+    }
+    return (clone.textContent || "").replace(/\s+/g, " ").trim();
+  }
+
+  function trackEtsyClick(url, label) {
     if (typeof gtag !== "function") return;
-    gtag("event", "etsy_click", url ? { link_url: url } : {});
+    gtag("event", "etsy_click", {
+      link_url: url || "",
+      page_path: (window.location && window.location.pathname) || "",
+      link_label: label || ""
+    });
   }
 
   function applyChoice(next) {
@@ -140,7 +156,7 @@
       if (!a) return;
       var href = a.href || "";
       if (/^https?:\/\/([^/]*\.)?etsy\.com(\/|$)/i.test(href)) {
-        trackEtsyClick(href);
+        trackEtsyClick(href, linkLabel(a));
       }
     });
   });

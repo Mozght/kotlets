@@ -1,4 +1,4 @@
-/* Kotlets — shop-standard listing palette, mobile first */
+/* DownloadPlanner — shop-standard listing palette, mobile first */
 :root{
   --navy:#17324D;
   --coral:#FF7A59;
@@ -52,7 +52,7 @@ a:hover{color:var(--navy)}
 }
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--navy)}
 .brand img{width:48px;height:45px;object-fit:contain}
-.brand-name{font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.brand-name{font-family:var(--display);font-weight:800;font-size:clamp(1.02rem, 3.4vw, 1.35rem);letter-spacing:-.03em}
 .nav-toggle{
   display:inline-flex;align-items:center;justify-content:center;
   width:44px;height:44px;border:2px solid var(--navy);border-radius:10px;
@@ -207,6 +207,7 @@ fieldset{border:0;padding:0;margin:0}
 .site-footer ul{list-style:none;margin:.3rem 0 0;padding:0}
 .site-footer li{margin:.3rem 0}
 .fine{font-size:.88rem;color:#c9d9ea;margin:1.4rem 0 0;max-width:46rem}
+.foot-grid .fine{margin-top:0}
 .copy{margin:.8rem 0 0;font-size:.88rem;color:#c9d9ea}
 
 .related{margin-bottom:3rem}
