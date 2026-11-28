@@ -77,7 +77,9 @@ def render(name, heading, support):
     brand = font(FONT_BOLD, 42)
     head = font(FONT_BOLD, 64)
     sub = font(FONT_REG, 32)
-    draw.text((72, 56), "DownloadPlanner", font=brand, fill=CORAL)
+    mark = Image.open(ROOT / "img/logo.png").convert("RGBA").resize((88, 88), Image.Resampling.LANCZOS)
+    img.paste(mark, (72, 40), mark)
+    draw.text((176, 62), "DownloadPlanner", font=brand, fill=CORAL)
     y = 150
     for line in wrap(draw, heading, head, 1040):
         draw.text((72, y), line, font=head, fill=WHITE)
