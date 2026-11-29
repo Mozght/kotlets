@@ -200,6 +200,10 @@ fieldset{border:0;padding:0;margin:0}
 .prose h3{margin:1.4rem 0 .5rem}
 .prose p,.prose li{color:#24384b}
 .prose ul,.prose ol{padding-left:1.2rem}
+.prose .table-scroll{overflow-x:auto;margin:1rem 0 1.4rem}
+.prose table{width:100%;border-collapse:collapse;font-size:.92rem;margin:0}
+.prose th,.prose td{text-align:left;padding:.45rem .55rem;border-bottom:1px solid var(--line);vertical-align:top}
+.prose td:nth-child(3),.prose th:nth-child(3){text-align:right;white-space:nowrap}
 .faq{margin-top:2rem;margin-bottom:3rem}
 .faq details{
   background:#fff;border-radius:14px;padding:.2rem 1rem;margin:0 0 .7rem;

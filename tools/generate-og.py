@@ -41,6 +41,7 @@ PAGES = [
     ("blog.png", "Trip planning guides", "Budget a trip, save toward it, and share the cost."),
     ("how-to-budget-for-a-trip.png", "How to Budget for a Trip", "Costs, a buffer, and a per-person figure."),
     ("how-to-save-money-on-a-trip.png", "10 Ways to Save Money on a Trip", "Set a total, cap the big lines, and save toward a date."),
+    ("how-much-does-a-ski-trip-cost.png", "How much does a ski trip cost?", "Official lift and rental rates, plus lodging, food and travel."),
     ("splitwise-alternative.png", "Free Splitwise Alternative", "A one-off group trip, in the browser, with no account."),
 ]
 
