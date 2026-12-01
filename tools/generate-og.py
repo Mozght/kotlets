@@ -43,6 +43,7 @@ PAGES = [
     ("how-to-save-money-on-a-trip.png", "10 Ways to Save Money on a Trip", "Set a total, cap the big lines, and save toward a date."),
     ("how-much-does-a-ski-trip-cost.png", "How much does a ski trip cost?", "Official lift and rental rates, plus lodging, food and travel."),
     ("how-much-to-save-for-a-vacation.png", "How much should you save for a vacation?", "Subtract what you have, divide by the time left, and check the date."),
+    ("road-trip-budget.png", "How to budget for a road trip", "Gas from miles and a fuel price, then lodging, food, tolls and a buffer."),
     ("splitwise-alternative.png", "Free Splitwise Alternative", "A one-off group trip, in the browser, with no account."),
 ]
 
